@@ -1,0 +1,3 @@
+[submodule "scenes/synthcity"]
+	path = scenes/synthcity
+	url = https://github.com/jeffbeene/synthcity.git
