@@ -9,7 +9,7 @@ export default function SceneViewer() {
   const [isFullscreen, setIsFullscreen] = useState(false);
 
   const sceneId = params.id;
-  const sceneSrc = `/api/scenes/${sceneId}`;
+  const sceneSrc = `/api/scenes/${sceneId}/index.html`;
 
   const toggleFullscreen = () => {
     if (!document.fullscreenElement) {
